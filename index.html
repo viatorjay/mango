@@ -1,1 +1,1557 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#191a16">
 
+<title>MANGOPOWER | 망고가 미래다.</title>
+<meta name="description" content="물리치료사 이망고의 1:1 퍼스널 트레이닝. 나에게 맞는 움직임을 찾아가는 시간.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black:#191a16;
+    --dark:#24251f;
+    --yellow:#f3c849;
+    --cream:#f8f7f1;
+    --white:#fff;
+    --gray:#77776f;
+    --line:#e7e5dc;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+body {
+    background:var(--cream);
+    color:var(--black);
+    font-family:'DM Sans','Noto Sans KR',sans-serif;
+    line-height:1.7;
+}
+
+a {
+    color:inherit;
+    text-decoration:none;
+}
+
+button,input,textarea,select {
+    font:inherit;
+}
+
+.container {
+    width:min(1100px,88%);
+    margin:auto;
+}
+
+section {
+    padding:100px 0;
+}
+
+.label {
+    color:#a98a2b;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:3px;
+    margin-bottom:18px;
+}
+
+.title {
+    font-size:clamp(30px,5vw,48px);
+    line-height:1.25;
+    letter-spacing:-1.8px;
+    font-weight:800;
+}
+
+.desc {
+    color:var(--gray);
+    font-size:14px;
+    line-height:2;
+    margin-top:20px;
+}
+
+/* HEADER */
+
+header {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:10;
+    color:white;
+}
+
+nav {
+    height:82px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #ffffff25;
+}
+
+.logo {
+    font-size:24px;
+    font-weight:800;
+    letter-spacing:-1px;
+}
+
+.logo span {
+    color:var(--yellow);
+}
+
+.nav-links {
+    display:flex;
+    gap:30px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.nav-links a:hover {
+    color:var(--yellow);
+}
+
+/* HERO */
+
+.hero {
+    min-height:700px;
+    height:90vh;
+    max-height:850px;
+    display:flex;
+    align-items:center;
+    color:white;
+    background:
+    linear-gradient(90deg,#151711eF 0%,#151711a0 55%,#15171140 100%),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85')
+    center/cover;
+}
+
+.hero-content {
+    padding-top:60px;
+}
+
+.hero .label {
+    color:var(--yellow);
+}
+
+.hero h1 {
+    font-size:clamp(48px,8vw,92px);
+    line-height:1.05;
+    letter-spacing:-4px;
+    font-weight:800;
+}
+
+.hero h1 span {
+    color:var(--yellow);
+}
+
+.hero-sub {
+    margin-top:28px;
+    color:#ffffffbd;
+    font-size:15px;
+    line-height:2;
+}
+
+.buttons {
+    display:flex;
+    gap:12px;
+    margin-top:38px;
+}
+
+.btn {
+    padding:15px 26px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:13px;
+    font-weight:700;
+    transition:.2s;
+    border:1px solid transparent;
+    cursor:pointer;
+}
+
+.btn-yellow {
+    background:var(--yellow);
+    color:var(--black);
+}
+
+.btn-yellow:hover {
+    background:white;
+}
+
+.btn-outline {
+    color:white;
+    border-color:#ffffff70;
+}
+
+.btn-outline:hover {
+    background:white;
+    color:var(--black);
+}
+
+/* BRAND */
+
+.brand {
+    background:var(--yellow);
+    padding:26px 0;
+    text-align:center;
+    font-size:15px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+/* ABOUT */
+
+.about {
+    background:var(--cream);
+}
+
+.about-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:75px;
+    align-items:center;
+}
+
+.about-image {
+    min-height:480px;
+    background:
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1100&q=85')
+    center/cover;
+}
+
+.about-text p {
+    color:var(--gray);
+    font-size:14px;
+    line-height:2.2;
+    margin-top:25px;
+}
+
+/* TRAINER */
+
+.trainer {
+    background:var(--black);
+    color:white;
+}
+
+.trainer-grid {
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:75px;
+    align-items:center;
+}
+
+.trainer-visual {
+    min-height:430px;
+    background:
+    linear-gradient(145deg,#f3c849,#a47b22);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    color:var(--black);
+    text-align:center;
+}
+
+.trainer-visual .mango {
+    font-size:100px;
+    line-height:1;
+}
+
+.trainer-visual strong {
+    font-size:27px;
+    margin-top:20px;
+    letter-spacing:3px;
+}
+
+.trainer-info h2 {
+    font-size:42px;
+    margin-bottom:8px;
+}
+
+.trainer-info .english {
+    color:var(--yellow);
+    font-size:12px;
+    letter-spacing:3px;
+}
+
+.trainer-info>p {
+    color:#b7b7ad;
+    font-size:14px;
+    line-height:2.1;
+    margin-top:25px;
+}
+
+.credential {
+    margin-top:30px;
+    border-top:1px solid #ffffff25;
+}
+
+.credential div {
+    padding:15px 0;
+    border-bottom:1px solid #ffffff25;
+    font-size:13px;
+}
+
+.credential span {
+    color:var(--yellow);
+    font-weight:700;
+    margin-right:15px;
+}
+
+.social {
+    display:flex;
+    gap:12px;
+    margin-top:30px;
+}
+
+.social a {
+    border:1px solid #ffffff50;
+    padding:10px 18px;
+    font-size:12px;
+}
+
+.social a:hover {
+    background:var(--yellow);
+    color:var(--black);
+}
+
+/* PROGRAM */
+
+.program {
+    background:white;
+}
+
+.center {
+    text-align:center;
+}
+
+.program-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:55px;
+}
+
+.card {
+    border:1px solid var(--line);
+    padding:35px 28px;
+    transition:.25s;
+}
+
+.card:hover {
+    transform:translateY(-5px);
+    border-color:var(--yellow);
+}
+
+.card-number {
+    color:#b18d25;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+.card h3 {
+    margin:22px 0 12px;
+    font-size:20px;
+}
+
+.card p {
+    font-size:13px;
+    color:var(--gray);
+    line-height:2;
+}
+
+/* PROCESS */
+
+.process {
+    background:var(--cream);
+}
+
+.process-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    margin-top:45px;
+}
+
+.step {
+    padding:25px;
+    border-top:1px solid #ccc9bc;
+}
+
+.step span {
+    color:#a98a2b;
+    font-size:12px;
+    font-weight:800;
+}
+
+.step h3 {
+    font-size:17px;
+    margin-top:20px;
+}
+
+.step p {
+    color:var(--gray);
+    font-size:12px;
+    margin-top:12px;
+    line-height:2;
+}
+
+/* APPLICATION */
+
+.application {
+    background:white;
+}
+
+.form-box {
+    max-width:760px;
+    margin:50px auto 0;
+    padding:45px;
+    background:#fafaf6;
+    border:1px solid var(--line);
+}
+
+.form-group {
+    margin-bottom:30px;
+}
+
+.form-group>label {
+    display:block;
+    font-size:14px;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.required {
+    color:#c65c42;
+}
+
+.form-group input[type=text],
+.form-group textarea,
+.form-group select {
+    width:100%;
+    padding:15px;
+    background:white;
+    border:1px solid #dddcd3;
+    outline:none;
+    font-size:13px;
+}
+
+.form-group textarea {
+    min-height:110px;
+    resize:vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color:#b89a3d;
+}
+
+.options {
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+}
+
+.option {
+    cursor:pointer;
+}
+
+.option input {
+    display:none;
+}
+
+.option span {
+    display:block;
+    background:white;
+    border:1px solid #dddcd3;
+    padding:10px 17px;
+    font-size:12px;
+    transition:.2s;
+}
+
+.option input:checked+span {
+    background:var(--black);
+    color:white;
+    border-color:var(--black);
+}
+
+.notice {
+    background:#f1eee3;
+    padding:15px;
+    font-size:11px;
+    color:#77736a;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.consent {
+    display:flex;
+    gap:10px;
+    font-size:12px;
+    color:var(--gray);
+    margin:20px 0;
+    align-items:flex-start;
+}
+
+.submit {
+    width:100%;
+    padding:19px;
+    border:0;
+    background:var(--black);
+    color:white;
+    font-size:14px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.submit:hover {
+    background:#3c3d32;
+}
+
+/* RESULT */
+
+.result {
+    display:none;
+    margin-top:30px;
+    padding:25px;
+    background:#f4f0df;
+    border:1px solid #e4d7a8;
+}
+
+.result h3 {
+    font-size:19px;
+    margin-bottom:15px;
+}
+
+.result pre {
+    white-space:pre-wrap;
+    font-family:inherit;
+    font-size:13px;
+    line-height:2;
+}
+
+.result-actions {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-top:22px;
+}
+
+.result-actions button {
+    border:0;
+    padding:15px 8px;
+    cursor:pointer;
+    font-size:12px;
+    font-weight:700;
+}
+
+.copy {
+    background:#dedbcf;
+}
+
+.kakao {
+    background:#fee500;
+    color:#191919;
+}
+
+.status {
+    font-size:12px;
+    margin-top:12px;
+    color:#69675d;
+}
+
+/* FAQ */
+
+.faq {
+    background:var(--cream);
+}
+
+.faq-list {
+    max-width:760px;
+    margin:40px auto 0;
+}
+
+.faq-item {
+    border-bottom:1px solid #dedbd1;
+    padding:23px 0;
+}
+
+.faq-item h3 {
+    font-size:14px;
+}
+
+.faq-item p {
+    color:var(--gray);
+    font-size:13px;
+    margin-top:10px;
+    line-height:2;
+}
+
+/* CONTACT */
+
+.contact {
+    background:var(--black);
+    color:white;
+    text-align:center;
+}
+
+.contact p {
+    color:#b9b9b0;
+    font-size:14px;
+    margin-top:20px;
+}
+
+.contact .social {
+    justify-content:center;
+}
+
+/* FOOTER */
+
+footer {
+    background:#11120f;
+    color:#92928a;
+    padding:28px 0;
+    font-size:11px;
+}
+
+.footer-inner {
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px) {
+
+    section {
+        padding:75px 0;
+    }
+
+    nav {
+        height:70px;
+    }
+
+    .nav-links {
+        gap:13px;
+        font-size:10px;
+    }
+
+    .nav-links a:nth-child(2),
+    .nav-links a:nth-child(3) {
+        display:none;
+    }
+
+    .hero {
+        min-height:650px;
+        height:85vh;
+    }
+
+    .hero h1 {
+        font-size:51px;
+        letter-spacing:-2px;
+    }
+
+    .about-grid,
+    .trainer-grid {
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .about-image {
+        min-height:330px;
+    }
+
+    .trainer-visual {
+        min-height:320px;
+    }
+
+    .program-grid {
+        grid-template-columns:1fr;
+    }
+
+    .process-grid {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .form-box {
+        padding:25px 18px;
+    }
+
+    .result-actions {
+        grid-template-columns:1fr;
+    }
+
+    .footer-inner {
+        flex-direction:column;
+    }
+}
+
+@media(max-width:380px) {
+    .hero h1 {
+        font-size:43px;
+    }
+
+    .nav-links {
+        gap:8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <a href="#" class="logo">MANGO<span>POWER.</span></a>
+
+            <div class="nav-links">
+                <a href="#about">ABOUT</a>
+                <a href="#program">PROGRAM</a>
+                <a href="#trainer">TRAINER</a>
+                <a href="#apply">APPLY</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="container hero-content">
+
+        <div class="label">PERSONAL TRAINING STUDIO</div>
+
+        <h1>
+            MANGO<br>
+            <span>POWER.</span>
+        </h1>
+
+        <p class="hero-sub">
+            망고가 미래다.<br>
+            THE FUTURE OF MOVEMENT.<br><br>
+            나의 몸을 이해하고<br>
+            더 나은 움직임을 만들어가는 시간.
+        </p>
+
+        <div class="buttons">
+            <a href="#program" class="btn btn-yellow">
+                레슨 알아보기
+            </a>
+
+            <a href="#apply" class="btn btn-outline">
+                레슨 신청하기
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<div class="brand">
+    망고가 미래다. &nbsp; / &nbsp; MOVE WITH PURPOSE.
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image"></div>
+
+        <div>
+
+            <div class="label">OUR PHILOSOPHY</div>
+
+            <h2 class="title">
+                모든 몸에는<br>
+                각자의 움직임이<br>
+                있습니다.
+            </h2>
+
+            <p class="desc">
+                운동에는 하나의 정답만 존재하지 않습니다.
+                사람마다 신체적 특성과 운동 경험,
+                목표가 다르기 때문입니다.
+                <br><br>
+                MANGOPOWER는 개인의 움직임을 이해하고
+                각자의 목표에 맞는 운동 방법을 찾아갑니다.
+                <br><br>
+                무리한 변화보다 올바른 과정,
+                일시적인 결과보다 지속 가능한 움직임을
+                중요하게 생각합니다.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRAINER -->
+
+<section class="trainer" id="trainer">
+
+    <div class="container trainer-grid">
+
+        <div class="trainer-visual">
+            <div class="mango">🥭</div>
+            <strong>MANGO POWER</strong>
+            <small>THE FUTURE IS MANGO.</small>
+        </div>
+
+        <div class="trainer-info">
+
+            <div class="label">MEET YOUR TRAINER</div>
+
+            <h2>이망고</h2>
+
+            <div class="english">MANGO / PERSONAL TRAINER</div>
+
+            <p>
+                안녕하세요. MANGOPOWER 이망고입니다.
+                <br><br>
+                물리치료와 필라테스 경험을 바탕으로
+                개인의 움직임과 운동 목적을 고려한
+                1:1 맞춤형 트레이닝을 지향합니다.
+                <br><br>
+                운동이 처음인 분도 편안하게 시작할 수 있도록
+                함께하겠습니다.
+            </p>
+
+            <div class="credential">
+
+                <div>
+                    <span>QUALIFICATION</span>
+                    물리치료사
+                </div>
+
+                <div>
+                    <span>QUALIFICATION</span>
+                    필라테스 강사
+                </div>
+
+                <div>
+                    <span>EXPERIENCE</span>
+                    복싱 1년 (원투, 잽잽 가능)
+                </div>
+
+            </div>
+
+            <div class="social">
+
+                <a href="https://www.instagram.com/lilyiu_/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    INSTAGRAM ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROGRAM -->
+
+<section class="program" id="program">
+
+    <div class="container">
+
+        <div class="center">
+
+            <div class="label">TRAINING PROGRAM</div>
+
+            <h2 class="title">
+                Find Your Movement.
+            </h2>
+
+            <p class="desc">
+                나에게 필요한 움직임을 찾아가는 맞춤형 레슨
+            </p>
+
+        </div>
+
+        <div class="program-grid">
+
+            <div class="card">
+                <div class="card-number">01 / MOVEMENT</div>
+                <h3>움직임 개선</h3>
+                <p>
+                    개인의 움직임과 가동성을 고려하여
+                    보다 효율적인 운동 방법을
+                    찾아가는 프로그램입니다.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-number">02 / STRENGTH</div>
+                <h3>근력 및 체력 향상</h3>
+                <p>
+                    개인의 운동 수준에 맞춰
+                    기초 체력부터 근력 향상까지
+                    단계적으로 진행합니다.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-number">03 / PILATES</div>
+                <h3>필라테스 기반 트레이닝</h3>
+                <p>
+                    호흡과 움직임의 조절을 바탕으로
+                    신체 인식과 운동 수행 능력을
+                    향상시키는 데 집중합니다.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="desc center">
+            레슨 비용 및 진행 장소는 상담을 통해 안내해 드립니다.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+
+    <div class="container">
+
+        <div class="label">HOW IT WORKS</div>
+
+        <h2 class="title">처음부터 차근차근.</h2>
+
+        <div class="process-grid">
+
+            <div class="step">
+                <span>STEP 01</span>
+                <h3>레슨 신청</h3>
+                <p>
+                    신청서를 작성하고<br>
+                    희망 일정을 전달합니다.
+                </p>
+            </div>
+
+            <div class="step">
+                <span>STEP 02</span>
+                <h3>상담 진행</h3>
+                <p>
+                    운동 경험과 목표를<br>
+                    함께 확인합니다.
+                </p>
+            </div>
+
+            <div class="step">
+                <span>STEP 03</span>
+                <h3>움직임 확인</h3>
+                <p>
+                    개인의 운동 수준과<br>
+                    신체 상태를 확인합니다.
+                </p>
+            </div>
+
+            <div class="step">
+                <span>STEP 04</span>
+                <h3>맞춤 트레이닝</h3>
+                <p>
+                    개인의 목표에 맞춰<br>
+                    레슨을 진행합니다.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- APPLICATION -->
+
+<section class="application" id="apply">
+
+    <div class="container">
+
+        <div class="center">
+
+            <div class="label">APPLICATION</div>
+
+            <h2 class="title">
+                Start Your Journey.
+            </h2>
+
+            <p class="desc">
+                간단한 정보를 작성해 주시면<br>
+                상담을 도와드리겠습니다.
+            </p>
+
+        </div>
+
+        <div class="form-box">
+
+            <form id="applyForm">
+
+                <div class="form-group">
+
+                    <label>
+                        이름 <span class="required">*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="이름을 입력해 주세요"
+                        maxlength="30"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        가능한 요일 <span class="required">*</span>
+                    </label>
+
+                    <div class="options">
+
+                        <label class="option">
+                            <input type="checkbox" name="day" value="월요일">
+                            <span>월</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="day" value="화요일">
+                            <span>화</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="day" value="수요일">
+                            <span>수</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="day" value="목요일">
+                            <span>목</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="day" value="금요일">
+                            <span>금</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="day" value="토요일">
+                            <span>토</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="day" value="일요일">
+                            <span>일</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        가능한 시간 <span class="required">*</span>
+                    </label>
+
+                    <div class="options">
+
+                        <label class="option">
+                            <input type="checkbox" name="time" value="오전">
+                            <span>오전</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="time" value="오후">
+                            <span>오후</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="time" value="저녁">
+                            <span>저녁</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        운동 경험 <span class="required">*</span>
+                    </label>
+
+                    <textarea
+                        id="experience"
+                        placeholder="현재 운동 여부 및 과거 운동 경험을 알려주세요."
+                        maxlength="1000"
+                        required
+                    ></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        운동 목적 <span class="required">*</span>
+                    </label>
+
+                    <div class="options">
+
+                        <label class="option">
+                            <input type="checkbox" name="goal" value="체력 향상">
+                            <span>체력 향상</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="goal" value="근력 향상">
+                            <span>근력 향상</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="goal" value="체중 관리">
+                            <span>체중 관리</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="goal" value="체형 관리">
+                            <span>체형 관리</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="goal" value="움직임 개선">
+                            <span>움직임 개선</span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="goal" value="기타">
+                            <span>기타</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>신체 상태 및 참고 사항 (선택)</label>
+
+                    <textarea
+                        id="condition"
+                        placeholder="운동 시 불편한 움직임이나 참고 사항을 작성해 주세요. 민감한 의료정보는 입력하지 않아도 됩니다."
+                        maxlength="1000"
+                    ></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>사이트 유입 경로</label>
+
+                    <select id="source">
+
+                        <option value="선택하지 않음">선택해 주세요</option>
+                        <option value="인스타그램">인스타그램</option>
+                        <option value="유튜브">유튜브</option>
+                        <option value="지인 소개">지인 소개</option>
+                        <option value="인터넷 검색">인터넷 검색</option>
+                        <option value="기타">기타</option>
+
+                    </select>
+
+                </div>
+
+                <div class="notice">
+                    신청 정보는 이 웹사이트에 저장되지 않습니다.
+                    신청 완료 후 내용을 복사하여 카카오톡 오픈채팅으로
+                    직접 전달하는 방식입니다.
+                </div>
+
+                <label class="consent">
+
+                    <input type="checkbox" id="consent" required>
+
+                    <span>
+                        신청 내용이 카카오톡을 통해 직접 전달되는 방식임을
+                        확인했습니다. 민감한 개인정보는 입력하지 않겠습니다.
+                    </span>
+
+                </label>
+
+                <button type="submit" class="submit">
+                    신청 내용 확인하기 →
+                </button>
+
+            </form>
+
+            <div class="result" id="result">
+
+                <h3>신청서가 완성되었습니다! 🥭</h3>
+
+                <pre id="resultText"></pre>
+
+                <div class="result-actions">
+
+                    <button type="button" class="copy" id="copyBtn">
+                        신청 내용 복사
+                    </button>
+
+                    <button type="button" class="kakao" id="kakaoBtn">
+                        카카오톡으로 전달하기 ↗
+                    </button>
+
+                </div>
+
+                <p class="status" id="status">
+                    카카오톡으로 이동하기 전에 신청 내용을 복사해 주세요.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="faq">
+
+    <div class="container">
+
+        <div class="center">
+
+            <div class="label">FAQ</div>
+
+            <h2 class="title">궁금한 점이 있으신가요?</h2>
+
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <h3>Q. 운동 경험이 없어도 신청할 수 있나요?</h3>
+                <p>
+                    네. 운동 경험과 관계없이 현재 수준에 맞춰
+                    상담 및 레슨을 진행합니다.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q. 레슨 비용은 얼마인가요?</h3>
+                <p>
+                    레슨 횟수와 프로그램에 따라 달라질 수 있습니다.
+                    카카오톡으로 문의해 주세요.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q. 레슨 장소는 어디인가요?</h3>
+                <p>
+                    신청 후 상담을 통해 진행 장소와 일정을 안내해 드립니다.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Q. 신청하면 바로 예약이 확정되나요?</h3>
+                <p>
+                    신청은 상담 접수이며, 일정 확인 후 별도로
+                    예약을 확정해 드립니다.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+    <div class="container">
+
+        <div class="label">CONTACT</div>
+
+        <h2 class="title">망고가 미래다.</h2>
+
+        <p>
+            나의 움직임을 바꾸는 첫걸음.<br>
+            MANGOPOWER와 함께 시작해 보세요.
+        </p>
+
+        <div class="social">
+
+            <a
+                href="https://www.instagram.com/lilyiu_/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                INSTAGRAM ↗
+            </a>
+
+            <a
+                href="https://open.kakao.com/o/sKjhXR1i"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                KAKAO TALK ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container footer-inner">
+
+        <strong>MANGOPOWER.</strong>
+
+        <span>© 2026 MANGOPOWER. ALL RIGHTS RESERVED.</span>
+
+    </div>
+
+</footer>
+
+<script>
+
+/* 카카오톡 오픈채팅 주소 */
+
+const KAKAO_URL = "https://open.kakao.com/o/sKjhXR1i";
+
+let applicationText = "";
+
+
+/* 체크박스 값 가져오기 */
+
+function getChecked(name) {
+
+    return Array.from(
+        document.querySelectorAll(
+            'input[name="' + name + '"]:checked'
+        )
+    ).map(el => el.value);
+
+}
+
+
+/* 신청서 생성 */
+
+document.getElementById("applyForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name =
+        document.getElementById("name").value.trim();
+
+    const experience =
+        document.getElementById("experience").value.trim();
+
+    const condition =
+        document.getElementById("condition").value.trim();
+
+    const source =
+        document.getElementById("source").value;
+
+    const days = getChecked("day");
+    const times = getChecked("time");
+    const goals = getChecked("goal");
+
+    if (!name || !experience) {
+        alert("필수 정보를 입력해 주세요.");
+        return;
+    }
+
+    if (!days.length) {
+        alert("가능한 요일을 선택해 주세요.");
+        return;
+    }
+
+    if (!times.length) {
+        alert("가능한 시간을 선택해 주세요.");
+        return;
+    }
+
+    if (!goals.length) {
+        alert("운동 목적을 선택해 주세요.");
+        return;
+    }
+
+    if (!document.getElementById("consent").checked) {
+        alert("안내 사항을 확인해 주세요.");
+        return;
+    }
+
+    applicationText =
+`[MANGOPOWER 1:1 레슨 신청]
+
+이름 : ${name}
+
+가능한 요일 : ${days.join(", ")}
+
+가능한 시간 : ${times.join(", ")}
+
+운동 경험 :
+${experience}
+
+운동 목적 :
+${goals.join(", ")}
+
+신체 상태 및 참고 사항 :
+${condition || "별도 내용 없음"}
+
+사이트 유입 경로 : ${source}
+
+--------------------------
+MANGOPOWER
+망고가 미래다.
+TRAINER : 이망고`;
+
+    document.getElementById("resultText")
+        .textContent = applicationText;
+
+    document.getElementById("result").style.display = "block";
+
+    document.getElementById("status").textContent =
+        "신청 내용이 생성되었습니다. 복사 후 카카오톡으로 전달해 주세요.";
+
+    document.getElementById("result")
+        .scrollIntoView({
+            behavior:"smooth",
+            block:"center"
+        });
+
+});
+
+
+/* 클립보드 복사 */
+
+async function copyApplication() {
+
+    if (!applicationText) return false;
+
+    try {
+
+        if (navigator.clipboard && window.isSecureContext) {
+
+            await navigator.clipboard.writeText(applicationText);
+
+        } else {
+
+            const textarea = document.createElement("textarea");
+
+            textarea.value = applicationText;
+
+            textarea.style.position = "fixed";
+            textarea.style.opacity = "0";
+
+            document.body.appendChild(textarea);
+
+            textarea.select();
+
+            const success = document.execCommand("copy");
+
+            textarea.remove();
+
+            if (!success) throw new Error("Copy failed");
+
+        }
+
+        document.getElementById("status").textContent =
+            "✓ 신청 내용이 복사되었습니다.";
+
+        return true;
+
+    } catch(error) {
+
+        document.getElementById("status").textContent =
+            "자동 복사에 실패했습니다. 신청 내용을 길게 눌러 복사해 주세요.";
+
+        return false;
+
+    }
+
+}
+
+
+/* 복사 버튼 */
+
+document.getElementById("copyBtn")
+.addEventListener("click", async function() {
+
+    const success = await copyApplication();
+
+    if (success) {
+        alert("신청 내용이 복사되었습니다!");
+    }
+
+});
+
+
+/* 카카오톡 연결 */
+
+document.getElementById("kakaoBtn")
+.addEventListener("click", async function() {
+
+    if (!applicationText) return;
+
+    // 사용자 클릭 시점에 카카오톡 창을 먼저 연다.
+    const popup = window.open(KAKAO_URL, "_blank");
+
+    const copied = await copyApplication();
+
+    if (popup) {
+        popup.opener = null;
+    }
+
+    if (copied) {
+
+        alert(
+            "신청 내용이 복사되었습니다.\n\n" +
+            "카카오톡 채팅방에서 입력창을 길게 눌러\n" +
+            "붙여넣기 후 전송해 주세요."
+        );
+
+    } else {
+
+        alert(
+            "카카오톡 채팅방이 열렸습니다.\n" +
+            "신청 내용을 직접 복사해서 전달해 주세요."
+        );
+
+    }
+
+});
+
+</script>
+
+</body>
+  </html>
